@@ -1,0 +1,12 @@
+{
+ "version": "10.49",
+ "notes": "10.49: updates download by 3 roads with a file check; file opens / dies / saves and problems go to the admin app",
+ "url": "https://github.com/abdulbasit995/zamzam-die-maker-updates/raw/main/DieMakerSoftware-Setup-admin.exe",
+ "mirrors": [
+  "https://abdulbasit995.github.io/zamzam-die-maker-updates/DieMakerSoftware-Setup-admin.exe",
+  "https://raw.githubusercontent.com/abdulbasit995/zamzam-die-maker-updates/main/DieMakerSoftware-Setup-admin.exe"
+ ],
+ "size": 61634002,
+ "sha256": "aef4a7195765e410c95c863cf79da92e52934649e7860174d75f859fa2d37623",
+ "testers": []
+}
