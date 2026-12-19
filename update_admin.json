@@ -1,0 +1,12 @@
+{
+ "version": "10.51",
+ "notes": "Packaging CAD (admin): ArtiosCAD-type styles - folding carton builder, sleeve, trays, FEFCO; UPS, border, bridges, mix job, export",
+ "url": "https://github.com/abdulbasit995/zamzam-die-maker-updates/raw/main/DieMakerSoftware-Setup-admin.exe",
+ "mirrors": [
+  "https://abdulbasit995.github.io/zamzam-die-maker-updates/DieMakerSoftware-Setup-admin.exe",
+  "https://raw.githubusercontent.com/abdulbasit995/zamzam-die-maker-updates/main/DieMakerSoftware-Setup-admin.exe"
+ ],
+ "size": 61674753,
+ "sha256": "a7129752753069f999f20b4a576bd03966bd263e1694c0b003e46e1054d21ace",
+ "testers": []
+}
